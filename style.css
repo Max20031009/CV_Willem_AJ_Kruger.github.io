@@ -1,0 +1,157 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: #fff;
+    margin: 0;
+}
+
+.header {
+    text-align: center;
+    padding: 20px;
+}
+
+.profile-img {
+    width: 120px;
+    border-radius: 50%;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: #111827;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    border-bottom: 2px solid #3b82f6;
+    padding-bottom: 5px;
+}
+
+.row {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.row span {
+    width: 250px;
+    font-weight: bold;
+    color: #93c5fd;
+}
+
+.row p {
+    flex: 1;
+    margin: 0;
+}
+
+.connect {
+    text-align: center;
+    background: #0f172a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: 1px solid #3b82f6;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+.top-buttons {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.dropdown-btn {
+    margin: 20px auto;        
+    display: block;           
+    padding: 10px 20px;
+    background-color: #1f3a5f;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;      
+    text-align: center;
+}
+.image-dropdown {
+    display: none;
+    margin-top: 20px;
+    text-align: center; /* centers everything */
+}
+
+.image-dropdown img {
+    width: 250px;
+    display: block;
+    margin: 15px auto;  
+    padding: 5px;        
+    background-color: white; 
+    border-radius: 10px; 
+}
+.skills-container {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.skills-left {
+    flex: 1;
+}
+
+.skills-left p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.skills-right {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.skill-box {
+    background-color: #1a2e4a;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.skill-box h4 {
+    margin-bottom: 5px;
+    color: #6fb3ff;
+}
+
+.skill-box p {
+    font-size: 14px;
+}
+.social-links {
+    text-align: center;
+    margin-top: 20px;
+}
+.social-btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    color: white;
+    border: 1px solid #4da3ff;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.social-btn:hover {
+    background-color: #4da3ff;
+    color: black;
+}
